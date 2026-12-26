@@ -1,0 +1,11 @@
+# Muse 核心域名
+- DOMAIN-SUFFIX,muse.ai,proxy
+- DOMAIN-SUFFIX,museai.com,proxy
+- DOMAIN-SUFFIX,ecto1.ai,proxy
+
+# Meta 账号认证与后端通信（需与上面走同一地区节点）
+- DOMAIN-SUFFIX,meta.ai,proxy
+- DOMAIN-SUFFIX,meta.com,proxy
+- DOMAIN-SUFFIX,facebook.com,proxy
+- DOMAIN-SUFFIX,fbcdn.net,proxy
+- DOMAIN-SUFFIX,instagram.com,proxy
